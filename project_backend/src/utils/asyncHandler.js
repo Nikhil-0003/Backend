@@ -11,7 +11,7 @@ export {asyncHandler}
 
 
 
-// const asyncHandler=(fn)=>async (req,res,next)=>{
+// const asyncHandler=(fn)=>async (req,res,next)=>{     // next is used to flag middleware
 //     try{
 //         await fn(req,res,next)
 //     }catch(error){

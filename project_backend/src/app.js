@@ -3,7 +3,7 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 
 const app=express()
-app.use(cors({
+app.use(cors({  // app.use() is used when we use middlewares
     origin:process.env.CORS_ORIGIN,
     credentials:true
 }))
